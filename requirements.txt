@@ -1,0 +1,14 @@
+# Pinned for Colab A100 (CUDA 12.x). Install order matters: torch is preinstalled on Colab.
+# diffusers + transformers for the Stable Diffusion backbone, accelerate for mixed precision.
+diffusers==0.27.2
+transformers==4.40.2
+accelerate==0.30.1
+tifffile==2024.5.22
+numpy==1.26.4
+scipy==1.13.1
+scikit-image==0.23.2        # SSIM, elastic/morphology helpers
+lpips==0.1.4                # perceptual nearest-neighbor (memorization check)
+einops==0.8.0
+tqdm==4.66.4
+kaggle==1.6.14              # pull the private confidential dataset
+matplotlib==3.9.0          # QC montages only
